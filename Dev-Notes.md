@@ -3,7 +3,7 @@ These are some notes on steps taken during development. Might be useful for othe
 To test the stdin/stdout functionality the package exports a function called `io()`. To use it run the following commands in the REPL.
 
 ```R
-devtools::install_github("technologiestiftung/fhpredict")
+devtools::install_github("technologiestiftung/fhpredict", ref="v0.1.0-beta")
 ```
 
 Create a script `testio.R` and add the following code: 
